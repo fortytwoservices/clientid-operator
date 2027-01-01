@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.0](https://github.com/fortytwoservices/clientid-operator/compare/v1.0.0...v1.1.0) (2027-01-01)
+
+
+### Features
+
+* **ci:** test with Go 1.27.1 ([ec5e4e8](https://github.com/fortytwoservices/clientid-operator/commit/ec5e4e871b13d03e6b035ab7839703bb5f2d3344))
+* **ci:** test with Go 1.27.1 ([a49cf84](https://github.com/fortytwoservices/clientid-operator/commit/a49cf84eaa1c09c61afc84f27cd90d90d55dcfee))
+
 ## 1.0.0 (2026-08-13)
 
 
